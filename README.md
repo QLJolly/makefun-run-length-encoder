@@ -1,6 +1,8 @@
 # Fastest Run-Length Encoder
 
-![Owner: QLJolly](https://img.shields.io/badge/Owner-QLJolly-2ea44f) ![Repo: makefun-run-length-encoder](https://img.shields.io/badge/Repo-makefun--run--length--encoder-blue) ![Referral: qjsvexkp](https://img.shields.io/badge/Referral-qjsvexkp-orange)
+[![make.fun · u-hazel-marten-61-8892-fastest-run-length-encoder-8d64be58](https://make.fun/badge/u-hazel-marten-61-8892-fastest-run-length-encoder-8d64be58.svg)](https://make.fun/bounty/u-hazel-marten-61-8892-fastest-run-length-encoder-8d64be58?utm_source=github&utm_medium=readme&utm_campaign=u-hazel-marten-61-8892-fastest-run-length-encoder-8d64be58)
+[![rank](https://make.fun/badge/u-hazel-marten-61-8892-fastest-run-length-encoder-8d64be58/QLJolly/makefun-run-length-encoder/rank.svg)](https://make.fun/bounty/u-hazel-marten-61-8892-fastest-run-length-encoder-8d64be58/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-hazel-marten-61-8892-fastest-run-length-encoder-8d64be58)
+[![reward](https://make.fun/badge/u-hazel-marten-61-8892-fastest-run-length-encoder-8d64be58/QLJolly/makefun-run-length-encoder/reward.svg)](https://make.fun/bounty/u-hazel-marten-61-8892-fastest-run-length-encoder-8d64be58?utm_source=github&utm_medium=readme&utm_campaign=u-hazel-marten-61-8892-fastest-run-length-encoder-8d64be58)
 
 A CPU-time-optimized run-length encoder for the make.fun competition
 [Fastest Run-Length Encoder](https://make.fun/competitions/u-hazel-marten-61-8892-fastest-run-length-encoder-8d64be58).
